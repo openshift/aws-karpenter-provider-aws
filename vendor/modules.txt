@@ -1287,7 +1287,7 @@ sigs.k8s.io/controller-runtime/pkg/webhook/internal/metrics
 ## explicit; go 1.23
 sigs.k8s.io/json
 sigs.k8s.io/json/internal/golang/encoding/json
-# sigs.k8s.io/karpenter v1.15.1 => github.com/openshift/kubernetes-sigs-karpenter v0.0.0-20261204225338-08ad23670c89
+# sigs.k8s.io/karpenter v1.15.1 => github.com/openshift/kubernetes-sigs-karpenter v0.0.0-20261210131658-d79d341e0ad1
 ## explicit; go 1.26.3
 sigs.k8s.io/karpenter/kwok/apis
 sigs.k8s.io/karpenter/kwok/apis/v1alpha1
@@ -1383,4 +1383,4 @@ sigs.k8s.io/structured-merge-diff/v6/value
 # sigs.k8s.io/yaml v1.6.0
 ## explicit; go 1.22
 sigs.k8s.io/yaml
-# sigs.k8s.io/karpenter => github.com/openshift/kubernetes-sigs-karpenter v0.0.0-20261204225338-08ad23670c89
+# sigs.k8s.io/karpenter => github.com/openshift/kubernetes-sigs-karpenter v0.0.0-20261210131658-d79d341e0ad1
